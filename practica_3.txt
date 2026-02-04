@@ -1,0 +1,12 @@
+useradd alexr
+usermod -aG wheel alexr
+cat /etc/passwd
+clear
+groupadd guest
+useradd alexr2
+usermod -aG guest alexr2
+cat /etc/group
+userdel alexr2
+userdel alexr
+groupdel guest
+cat /etc/group

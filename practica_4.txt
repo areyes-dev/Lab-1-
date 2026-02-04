@@ -1,0 +1,24 @@
+mkdir materia
+cd materia
+touch estudiante.txt
+vi estudiante.txt
+i
+:wq
+chmod 700 estudiante.txt
+chmod 770 estudiante.txt
+ls -l
+clear
+cd
+cd /home/areyes
+ls
+mkdir materia2
+cd materia2
+cp ../materia/estudiante.txt materia2
+ls
+cd materia2
+ls
+cat estudiante.txt
+clear
+cd /home/areyes
+rm -rf materia materia2
+ls
